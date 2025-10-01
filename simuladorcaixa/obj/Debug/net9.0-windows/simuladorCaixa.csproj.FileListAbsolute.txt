@@ -1,0 +1,16 @@
+C:\Users\Aluno\source\repos\simuladorCaixa\bin\Debug\net9.0-windows\simuladorCaixa.exe
+C:\Users\Aluno\source\repos\simuladorCaixa\bin\Debug\net9.0-windows\simuladorCaixa.deps.json
+C:\Users\Aluno\source\repos\simuladorCaixa\bin\Debug\net9.0-windows\simuladorCaixa.runtimeconfig.json
+C:\Users\Aluno\source\repos\simuladorCaixa\bin\Debug\net9.0-windows\simuladorCaixa.dll
+C:\Users\Aluno\source\repos\simuladorCaixa\bin\Debug\net9.0-windows\simuladorCaixa.pdb
+C:\Users\Aluno\source\repos\simuladorCaixa\obj\Debug\net9.0-windows\simuladorCaixa.Form1.resources
+C:\Users\Aluno\source\repos\simuladorCaixa\obj\Debug\net9.0-windows\simuladorCaixa.csproj.GenerateResource.cache
+C:\Users\Aluno\source\repos\simuladorCaixa\obj\Debug\net9.0-windows\simuladorCaixa.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aluno\source\repos\simuladorCaixa\obj\Debug\net9.0-windows\simuladorCaixa.AssemblyInfoInputs.cache
+C:\Users\Aluno\source\repos\simuladorCaixa\obj\Debug\net9.0-windows\simuladorCaixa.AssemblyInfo.cs
+C:\Users\Aluno\source\repos\simuladorCaixa\obj\Debug\net9.0-windows\simuladorCaixa.csproj.CoreCompileInputs.cache
+C:\Users\Aluno\source\repos\simuladorCaixa\obj\Debug\net9.0-windows\simuladorCaixa.dll
+C:\Users\Aluno\source\repos\simuladorCaixa\obj\Debug\net9.0-windows\refint\simuladorCaixa.dll
+C:\Users\Aluno\source\repos\simuladorCaixa\obj\Debug\net9.0-windows\simuladorCaixa.pdb
+C:\Users\Aluno\source\repos\simuladorCaixa\obj\Debug\net9.0-windows\simuladorCaixa.genruntimeconfig.cache
+C:\Users\Aluno\source\repos\simuladorCaixa\obj\Debug\net9.0-windows\ref\simuladorCaixa.dll
